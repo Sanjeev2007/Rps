@@ -1,0 +1,35 @@
+body{
+  font-family: sans-serif;
+  background-color: black;
+  color:white
+}
+
+.rps-button {
+  background-color: black;
+  border: 10px;
+}
+.rps-button:hover{
+  cursor: pointer;
+}
+
+.rps{
+  width: 100px;
+  border-radius: 100px;
+  border: 3px solid white;
+}
+.moves{
+  width: 100px;
+}
+
+/* Hide all move images by default */
+.move-img {
+  width: 50px;
+  display: none;
+  /* Hidden by default */
+}
+
+/* Only show images with the 'active' class */
+.move-img.active {
+  display: inline-block;
+  /* Make it visible */
+}
