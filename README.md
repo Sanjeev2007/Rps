@@ -90,9 +90,11 @@ The game uses browser localStorage to save your score between sessions. Your win
 - `.move-img`: Base styling for move indicators
 - `.move-img.active`: Shows active moves
 
-## 🎮 Demo
+## 🌐 Live Demo
 
-Simply open the `rps-dom.html` file in your browser to start playing immediately. No additional setup or dependencies required!
+**Play the game online**: [Rock Paper Scissors DOM Game](https://sanjeev2007.github.io/JavaScript/rps-dom/rps-dom.html)
+
+You can also run it locally by simply opening the `rps-dom.html` file in your browser. No additional setup or dependencies required!
 
 ## 📄 License
 
