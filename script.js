@@ -128,13 +128,13 @@ function scoreTracker(result){
     
 }
 function moves(){
-    // First, remove 'active' class from ALL move images
+    
     const allImages = document.querySelectorAll('.move-img');
     allImages.forEach(img => {
         img.classList.remove('active');
     });
 
-    // Then, add 'active' class to the player's move image
+    
     if (playerMove === 'Rock') {
         document.querySelector('.player-rock').classList.add('active');
     }
@@ -145,7 +145,7 @@ function moves(){
         document.querySelector('.player-scissors').classList.add('active');
     }
 
-    // Add 'active' class to the computer's move image
+   
     if (computerChoice === 'Rock') {
         document.querySelector('.computer-rock').classList.add('active');
     }
